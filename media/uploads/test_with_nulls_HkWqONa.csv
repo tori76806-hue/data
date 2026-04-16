@@ -1,0 +1,8 @@
+name,age,city,salary
+John,25,New York,50000
+Jane,30,Boston,
+Bob,,Chicago,75000
+Alice,28,New York,65000
+,32,Boston,80000
+Charlie,35,Chicago,85000
+David,27,,70000
